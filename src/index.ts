@@ -15,6 +15,7 @@ app.use(
       'https://5bfe4e02.routemargin.pages.dev',
       'https://d1f58657.routemargin.pages.dev',
       'https://3d75bf44.routemargin.pages.dev',
+      'https://fc23ceb5.routemargin.pages.dev',
     ],
     allowMethods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
     allowHeaders: ['Content-Type'],
